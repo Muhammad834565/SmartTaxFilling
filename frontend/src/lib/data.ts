@@ -95,6 +95,8 @@ export const SITE_INFO = {
   phone: '+1 936 220 6795',
   whatsapp: '+19362206795',
   whatsappUrl: 'https://wa.me/19362206795',
+  facebook: 'https://www.facebook.com/profile.php?id=61593440409973',
+  instagram: 'https://www.instagram.com/smartax_global?bqrl=eWc2b2oybDMxOGV4',
   address: '401 Timbered dr. Lufkin Texas 75901',
   workingHours: 'Mon - Fri: 9:00 AM - 6:00 PM CST',
   logoText: 'SMARTax Global',

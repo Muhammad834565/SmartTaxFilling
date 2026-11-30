@@ -28,9 +28,9 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-3 items-stretch">
 
             {/* Block 1: Location */}
-            <div className="flex items-center gap-4 py-8 md:pr-6 border-b md:border-b-0 md:border-r border-[#152c4e]">
-              <div className="w-13 h-13 rounded-lg bg-[#2DC55F] text-slate-950 flex items-center justify-center shrink-0 shadow-lg shadow-[#2DC55F]/20">
-                <MapPin className="w-6 h-6 text-slate-950" />
+            <div className="flex items-center gap-4 py-8 md:pr-6 border-b md:border-b-0 md:border-r border-[#152c4e] group">
+              <div className="w-12 h-12 rounded-xl border-2 border-[#2DC55F] bg-[#2DC55F]/10 text-[#2DC55F] flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(45,197,95,0.25)] group-hover:bg-[#2DC55F]/20 group-hover:shadow-[0_0_22px_rgba(45,197,95,0.45)] group-hover:scale-105 transition-all duration-300">
+                <MapPin className="w-6 h-6 text-[#2DC55F]" strokeWidth={2} />
               </div>
               <div className="leading-tight">
                 <div className="text-xs font-bold text-[#2DC55F] uppercase tracking-wider mb-1">
@@ -43,9 +43,9 @@ export default function Footer() {
             </div>
 
             {/* Block 2: Send email */}
-            <div className="flex items-center gap-4 py-8 md:px-6 border-b md:border-b-0 md:border-r border-[#152c4e]">
-              <div className="w-13 h-13 rounded-lg bg-[#2DC55F] text-slate-950 flex items-center justify-center shrink-0 shadow-lg shadow-[#2DC55F]/20">
-                <Mail className="w-6 h-6 text-slate-950" />
+            <div className="flex items-center gap-4 py-8 md:px-6 border-b md:border-b-0 md:border-r border-[#152c4e] group">
+              <div className="w-12 h-12 rounded-xl border-2 border-[#2DC55F] bg-[#2DC55F]/10 text-[#2DC55F] flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(45,197,95,0.25)] group-hover:bg-[#2DC55F]/20 group-hover:shadow-[0_0_22px_rgba(45,197,95,0.45)] group-hover:scale-105 transition-all duration-300">
+                <Mail className="w-6 h-6 text-[#2DC55F]" strokeWidth={2} />
               </div>
               <div className="leading-tight">
                 <div className="text-xs font-bold text-[#2DC55F] uppercase tracking-wider mb-1">
@@ -57,14 +57,19 @@ export default function Footer() {
                 >
                   {SITE_INFO.email}
                 </a>
-                <span className="text-xs text-slate-400">abdul_malik@smartaxglobal.com</span>
+                <a
+                  href="mailto:info@smartaxglobal.com"
+                  className="text-xs text-slate-400 hover:text-[#2DC55F] transition-colors block"
+                >
+                  info@smartaxglobal.com
+                </a>
               </div>
             </div>
 
             {/* Block 3: Chevron (> shape) Green Phone / Question Banner */}
             <div className="relative py-8 md:pl-12 flex items-center bg-[#2DC55F] text-slate-950 md:[clip-path:polygon(28px_0,100%_0,100%_100%,28px_100%,0_50%)] -mx-4 sm:-mx-6 lg:-mx-8 px-8 sm:px-10">
-              <div className="w-13 h-13 rounded-lg bg-[#0c1a2e] text-[#2DC55F] flex items-center justify-center shrink-0 mr-4 shadow-md">
-                <Headphones className="w-6 h-6 text-[#2DC55F]" />
+              <div className="w-12 h-12 rounded-xl bg-[#0c1a2e] text-[#2DC55F] flex items-center justify-center shrink-0 mr-4 shadow-md">
+                <Headphones className="w-6 h-6 text-[#2DC55F]" strokeWidth={2} />
               </div>
               <div className="leading-tight">
                 <div className="text-xs font-extrabold uppercase tracking-wider text-slate-900 mb-1">
@@ -139,14 +144,18 @@ export default function Footer() {
                 𝕏
               </a>
               <a
-                href="#"
+                href={SITE_INFO.facebook || "https://www.facebook.com/profile.php?id=61593440409973"}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-8 h-8 rounded-full bg-[#0c1e36] border border-[#1e3a63] flex items-center justify-center text-slate-300 hover:text-[#2DC55F] hover:border-[#2DC55F] transition-all"
                 aria-label="Facebook"
               >
                 <Facebook className="w-4 h-4" />
               </a>
               <a
-                href="#"
+                href={SITE_INFO.instagram || "https://www.instagram.com/smartax_global?bqrl=eWc2b2oybDMxOGV4"}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-8 h-8 rounded-full bg-[#0c1e36] border border-[#1e3a63] flex items-center justify-center text-slate-300 hover:text-[#2DC55F] hover:border-[#2DC55F] transition-all"
                 aria-label="Instagram"
               >
