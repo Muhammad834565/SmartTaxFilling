@@ -57,7 +57,7 @@ export default function Footer() {
                 >
                   {SITE_INFO.email}
                 </a>
-                <span className="text-xs text-slate-400">info@smartaxglobal.com</span>
+                <span className="text-xs text-slate-400">abdul_malik@smartaxglobal.com</span>
               </div>
             </div>
 

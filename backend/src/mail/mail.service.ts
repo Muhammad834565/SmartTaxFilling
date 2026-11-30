@@ -36,7 +36,7 @@ export class MailService {
   }
 
   private parseSender(fromStr: string): { name: string; email: string } {
-    // Format: "SMARTax Global" <info@smartaxglobal.com> or info@smartaxglobal.com
+    // Format: "SMARTax Global" <abdul_malik@smartaxglobal.com> or abdul_malik@smartaxglobal.com
     const match = fromStr.match(/"?([^"<]+)"?\s*<([^>]+)>/);
     if (match) {
       return { name: match[1].trim(), email: match[2].trim() };
@@ -51,7 +51,7 @@ export class MailService {
     htmlContent: string;
   }) {
     const apiKey = this.config.get<string>('BREVO_API_KEY')!.trim();
-    const fromRaw = this.config.get<string>('SMTP_FROM', 'SMARTax Global <info@smartaxglobal.com>');
+    const fromRaw = this.config.get<string>('SMTP_FROM', 'SMARTax Global <abdul_malik@smartaxglobal.com>');
     const sender = this.parseSender(fromRaw);
 
     const payload = {
@@ -88,7 +88,7 @@ export class MailService {
   }
 
   async sendInquiryNotification(data: InquiryEmailData) {
-    const notifyEmail = this.config.get<string>('NOTIFY_EMAIL', 'info@smartaxglobal.com');
+    const notifyEmail = this.config.get<string>('NOTIFY_EMAIL', 'abdul_malik@smartaxglobal.com');
     const brevoApiKey = this.config.get<string>('BREVO_API_KEY');
     const useBrevo = Boolean(brevoApiKey && brevoApiKey.trim().length > 0 && !brevoApiKey.includes('your-brevo-api-key'));
 
@@ -233,7 +233,7 @@ export class MailService {
                           </a>
                         </td>
                         <td>
-                          <a href="mailto:info@smartaxglobal.com" style="background-color: #0f172a; color: #ffffff; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-size: 13px; font-weight: 700; display: inline-block;">
+                          <a href="mailto:abdul_malik@smartaxglobal.com" style="background-color: #0f172a; color: #ffffff; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-size: 13px; font-weight: 700; display: inline-block;">
                             Email Advisor
                           </a>
                         </td>
@@ -288,7 +288,7 @@ export class MailService {
 
         this.logger.log(`Inquiry emails delivered via Brevo HTTP API for ${data.email}`);
       } else if (this.transporter) {
-        const from = this.config.get<string>('SMTP_FROM', '"SMARTax Global" <info@smartaxglobal.com>');
+        const from = this.config.get<string>('SMTP_FROM', '"SMARTax Global" <abdul_malik@smartaxglobal.com>');
 
         // Notify admin via SMTP
         await this.transporter.sendMail({
