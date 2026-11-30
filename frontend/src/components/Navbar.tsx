@@ -173,7 +173,9 @@ export default function Navbar() {
             {/* Social Icons group (Facebook, X, Instagram, Pinterest) */}
             <div className="flex items-stretch border-l border-slate-700/60">
               <a
-                href="#"
+                href={SITE_INFO.facebook || "https://www.facebook.com/profile.php?id=61593440409973"}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="flex items-center justify-center px-3 sm:px-3.5 border-r border-slate-700/60 text-white hover:text-[#2DC55F] transition-colors"
               >
@@ -189,7 +191,9 @@ export default function Navbar() {
               </a>
 
               <a
-                href="#"
+                href={SITE_INFO.instagram || "https://www.instagram.com/smartax_global?bqrl=eWc2b2oybDMxOGV4"}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram"
                 className="flex items-center justify-center px-3 sm:px-3.5 border-r border-slate-700/60 text-white hover:text-[#2DC55F] transition-colors"
               >

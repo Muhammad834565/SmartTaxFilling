@@ -111,6 +111,10 @@ const jsonLdOrganization = {
         postalCode: '75901',
         addressCountry: 'US',
       },
+      sameAs: [
+        'https://www.facebook.com/profile.php?id=61593440409973',
+        'https://www.instagram.com/smartax_global?bqrl=eWc2b2oybDMxOGV4',
+      ],
       contactPoint: [
         {
           '@type': 'ContactPoint',
