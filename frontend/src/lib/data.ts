@@ -29,20 +29,20 @@ export interface ServiceItem {
 export const SERVICES: ServiceItem[] = Array.isArray(serviceData)
   ? (serviceData as ServiceItem[])
   : [
-      ...((serviceData as any).USA || []),
-      ...((serviceData as any).UK || []),
-      ...((serviceData as any).Pakistan || []),
-      ...((serviceData as any).General || []),
-    ];
+    ...((serviceData as any).USA || []),
+    ...((serviceData as any).UK || []),
+    ...((serviceData as any).Pakistan || []),
+    ...((serviceData as any).General || []),
+  ];
 
 // Grouped services by region for convenient regional access
 export const SERVICES_BY_REGION: Record<'USA' | 'UK' | 'Pakistan' | 'General', ServiceItem[]> = Array.isArray(serviceData)
   ? {
-      USA: SERVICES.filter((s) => s.category === 'USA'),
-      UK: SERVICES.filter((s) => s.category === 'UK'),
-      Pakistan: SERVICES.filter((s) => s.category === 'Pakistan'),
-      General: SERVICES.filter((s) => s.category === 'General'),
-    }
+    USA: SERVICES.filter((s) => s.category === 'USA'),
+    UK: SERVICES.filter((s) => s.category === 'UK'),
+    Pakistan: SERVICES.filter((s) => s.category === 'Pakistan'),
+    General: SERVICES.filter((s) => s.category === 'General'),
+  }
   : (serviceData as any);
 
 export const SERVICE_IMAGES: Record<string, string> = SERVICES.reduce((acc, s) => {
@@ -97,7 +97,7 @@ export const SITE_INFO = {
   whatsappUrl: 'https://wa.me/19362206795',
   facebook: 'https://www.facebook.com/profile.php?id=61593440409973',
   instagram: 'https://www.instagram.com/smartax_global?bqrl=eWc2b2oybDMxOGV4',
-  address: '401 Timbered dr. Lufkin Texas 75901',
+  address: '102 Barberry CT Lufkin TX 75904-5402',
   workingHours: 'Mon - Fri: 9:00 AM - 6:00 PM CST',
   logoText: 'SMARTax Global',
   logoImage: '/uploads/2025/11/logo-2.png',

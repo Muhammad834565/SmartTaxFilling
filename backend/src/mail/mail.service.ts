@@ -243,7 +243,7 @@ export class MailService {
                     <p style="color: #64748b; font-size: 13px; line-height: 1.6; margin: 0; border-top: 1px solid #e2e8f0; padding-top: 20px;">
                       Warm regards,<br/>
                       <strong style="color: #0c1a2e; font-size: 14px;">The SMARTax Global Team</strong><br/>
-                      <span style="font-size: 12px; color: #94a3b8;">401 Timbered dr. Lufkin Texas 75901 | Phone: +1 936 220 6795</span>
+                      <span style="font-size: 12px; color: #94a3b8;">102 Barberry CT Lufkin TX 75904-5402 | Phone: +1 936 220 6795</span>
                     </p>
                   </td>
                 </tr>
